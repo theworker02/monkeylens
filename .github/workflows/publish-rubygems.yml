@@ -85,7 +85,7 @@ jobs:
 
       - name: Configure RubyGems trusted publishing
         if: steps.published.outputs.exists != 'true'
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Publish gem
         if: steps.published.outputs.exists != 'true'
